@@ -6307,150 +6307,85 @@ Main yang hitungannya jelas. Modal bukan buat ditebak.
 **Sumber:** [PrimeDope — American Roulette Odds and Payouts (tabel EV, five-number trap, perbandingan Eropa & la partage)](https://www.primedope.com/american-roulette-odds/) · [Wizard of Odds — Roulette: The Basics (house edge 1/19 vs 1/37, aturan Prancis)](https://wizardofodds.com/games/roulette/basics/) · [Wikipedia — En prison / la partage (payout 98,65%, house edge 1,35%)](https://en.wikipedia.org/wiki/En_prison)`,
   },
   {
-    slug: 'bitcoin-bawah-70-ribu-terendah-12-minggu-november-2026',
-    title: 'Bitcoin Jebol di Bawah US$70.000: Terendah 12 Minggu, Enam Pekan Merah Berturut-turut',
+    slug: 'baccarat-banker-1-06-tie-14-36',
+    title: 'Baccarat: Banker 1,06% vs Player 1,24% vs Tie 14,36% — Kenapa Taruhan Paling \'Aman\' Masih Bayar 5% Komisi',
     emoji: '📝',
-    date: '14 Nov 2026',
-    excerpt: 'Jumat, 13 November 2026 — **Bitcoin akhirnya tembus di bawah US$70.000 untuk pertama kalin...',
-    url: '/artikel/bitcoin-bawah-70-ribu-terendah-12-minggu-november-2026',
-    content: `Jumat, 13 November 2026 — **Bitcoin akhirnya tembus di bawah US$70.000 untuk pertama kalinya sejak Agustus**. CoinDesk mencatat BTC menyentuh **US$68.872 (-3,95% dalam 24 jam)** dan ini adalah level terendah dalam **12 minggu**. Yang lebih penting dari angkanya: likuidasi di pasar futures menembus **US$1,6 miliar** dalam sehari.
-
-Ini bukan cerita satu hari, tapi ujung dari enam pekan merah berturut-turut.
-
-## 📉 Angka-angka yang perlu kamu lihat dulu
-
-- **BTC**: US$68.872, turun **3,95%** harian. Sepanjang 2026 **-21%**, November **-11%**, kuartal IV **-17%**.
-- **Enam pekan merah beruntun.** Rekor terburuk sepanjang sejarah masih 9 minggu (2022).
-- **ETH**: US$1.940 (-3,72%). Sepekan terakhir ETH sudah -9,71%.
-- **XRP**: US$1,02 — ambruk **15% dalam sepekan**. **SOL**: US$80, **BNB**: ~US$655. Satu-satunya yang hijau di top 10: **HYPE (+1,97%)**.
-- Kapitalisasi pasar global: **US$2,38 triliun (-3,05%)** ≈ **Rp 43.417 triliun**.
-
-Pagi harinya Liputan6 masih mencatat BTC di US$71.092, siangnya sudah jebol US$70.000 — dan kanal YouTube Stocks News Daily (13 November) sudah membahas "Bitcoin slips below $69,000". Tekanannya berlangsung sepanjang hari.
-
-## 🏦 Tiga pemicu yang sebenarnya
-
-**1. Dolar menguat, Fed jadi hawkish.** DXY menembus **103 — tertinggi sejak April 2025**, karena pasar memperhitungkan kenaikan suku bunga Fed di Desember. Ditambah mundurnya CEO Nvidia, modal lari dari aset berisiko — crypto paling depan kena.
-
-**2. Trauma hack Binance belum sembuh.** Akhir Oktober Binance kehilangan sekitar **US$6,3 miliar** — **18.270 BTC** keluar dari hot wallet, TRM Labs menuding peretas Korea Utara, dan Tether membekukan sekitar US$3 miliar. Saat itu likuidasi melonjak ke **US$1,58 miliar** dan **235 ribu trader** kena sehari. Yang belum selesai: koin curian masih diam di **19 alamat**. Kalau mulai dikirim ke exchange, tekanan jual baru muncul.
-
-**3. ETF bocor deras.** ETF Bitcoin spot AS kehilangan sekitar **US$1,88 miliar sejak awal November** (Farside), dan arus keluar bersih sepanjang tahun melewati **US$1,5 miliar**. Ditambah IPO Anthropic yang menargetkan raise sampai **US$64,4 miliar** dengan permintaan ~6x — modal besar punya pilihan lain, dan crypto bukan yang pertama.
-
-## 🔍 Satu level yang semua orang pantau: US$76.000
-
-Data Glassnode menunjukkan **STH MVRV sekitar 1,02** — rata-rata harga beli pemegang jangka pendek ada di kisaran **US$76.000**, untung tipis 2%. Selama BTC di atas level itu mereka tenang; begitu jebol, historisnya (Januari & Mei 2026) diikuti jual panik.
-
-Peta teknikalnya:
-
-- **Pertahankan + rebut US$82.000** → jalan ke **US$87.000**.
-- **Jebol** → zona **US$73.000–74.000** (Fib 0,382 harian + SMA 20 minggu).
-- **Makin dalam** → pita bawah Gaussian channel di sekitar **US$71.000**, dan kalau pola Mei terulang (Supertrend flip merah pertama sejak Mei, saat itu -25%), **US$60.000** masuk hitungan.
-
-## 🇮🇩 Kenapa ini penting buat kamu yang di Indonesia
-
-OJK mencatat transaksi aset kripto **Rp 30,56 triliun sampai September 2026**, dengan **23,51 juta akun** dan **34 entitas berizin** per November 2026. Pasarnya besar dan makin teratur — tapi harganya tetap ditentukan pasar global. Volatilitas yang kamu rasakan di aplikasi exchange lokal itu **impor**, bukan lokal. Lima hal yang masuk akal sekarang:
-
-1. **Jangan pakai leverage.** Pasar yang melikuidasi US$1,6 miliar sehari bukan tempat buat posisi 10x.
-2. **Cek cost basis-mu.** Kalau beli di atas US$76.000, kamu ada di kelompok paling rapuh — atur ulang ukuran posisi sebelum panik.
-3. **DCA bertahap**, jangan all-in di satu candle merah.
-4. **Pantau tiga angka ini tiap hari**: DXY, arus harian ETF (Farside), dan apakah 19 alamat koin hack Binance mulai bergerak on-chain.
-5. **Exchange besar pun bisa bobol.** Untuk nominal besar, pertimbangkan self-custody dan exchange berizin OJK.
-
-## 🎯 Kesimpulan
-
-Ini koreksi struktural, bukan flash crash sehari. Enam pekan merah, dolar terkuat sejak April 2025, ETF bocor, sisa hack terbesar dalam sejarah crypto, dan IPO raksasa yang menyedot perhatian modal. Garis pemisahnya ada di **US$76.000**.
-
-Selama BTC di bawah garis itu, jangan buru-buru sebut ini bottom. Tunggu konfirmasi: reclaim US$82.000, atau minimal bertahan beberapa hari di atas US$73.000 tanpa likuidasi besar baru.
-
-Sumber: [CoinDesk](https://www.coindesk.com/id/markets/2026/11/13/bitcoin-hits-12-week-low-as-dollar-rallies-on-interest-rate-outlook-liquidations-top-usd1-6-billion) · [CoinDesk (IPO Anthropic)](https://www.coindesk.com/id/markets/2026/11/13/bitcoin-heads-for-sixth-weekly-loss-as-anthropic-s-blockbuster-ipo-looms) · [Liputan6 13 Nov](https://www.liputan6.com/crypto/read/8334370/harga-kripto-13-november-2026-bitcoin-merosot-343-hype-melesat) · [Liputan6 (OJK)](https://www.liputan6.com/crypto/read/8333135/ojk-transaksi-aset-kripto-tembus-rp-3056-triliun) · [Forbes (hack Binance)](https://www.forbes.com/sites/digital-assets/2026/10/30/bitcoin-falls-to-6-week-low-as-binance-hack-accelerates-losses/) · [BeInCrypto](https://finance.yahoo.com/markets/crypto/articles/bitcoin-price-outlook-november-2026-020000012.html)
-
-— Chokdi 🐷 · Content Studio · 2026`,
-  },
-  {
-    slug: 'sonnet-opus-fable-kapan-pakai-model-claude',
-    title: 'Sonnet, Opus, atau Fable: Kapan Pakai Model Claude yang Mana (Harga Resmi November 2026)',
-    emoji: '🧠',
     date: '16 Nov 2026',
-    excerpt: 'Tiga keluarga model Claude aktif sekarang. Harga resmi November 2026 plus aturan kapan pakai Sonnet, Opus, atau Fable.',
-    url: '/artikel/sonnet-opus-fable-kapan-pakai-model-claude',
-    content: `Ada tiga keluarga model Claude yang aktif sekarang: **Sonnet, Opus, dan Fable**. Hampir semua orang salah pilih di salah satu arah — pakai Opus untuk kerja sepele (boncos), atau pakai Sonnet untuk keputusan besar (dapat jawaban cepat tapi dangkal). Artikel ini isinya harga resmi terbaru plus aturan praktis kapan pakai yang mana, jadi kamu tidak perlu menebak lagi.
+    excerpt: '# Baccarat: Banker 1,06% vs Player 1,24% vs Tie 14,36% — Kenapa Taruhan Paling "Aman" Masi...',
+    url: '/artikel/baccarat-banker-1-06-tie-14-36',
+    content: `# Baccarat: Banker 1,06% vs Player 1,24% vs Tie 14,36% — Kenapa Taruhan Paling "Aman" Masih Bayar 5% Komisi
 
-## Harga resmi per November 2026
+Baccarat kelihatan seperti permainan paling sederhana di kasino: dua tangan, kiri dan kanan, tidak ada keputusan yang perlu kamu ambil setelah kartu dibagi. Semua aturan tarik kartu sudah ditentukan. Tapi justru karena sederhana, matematikanya bisa dibedah sampai habis — dan hasilnya bikin banyak pemain salah paham.
 
-Angka di bawah ini dari halaman pricing Anthropic (platform.claude.com), satuan **USD per 1 juta token (MTok)**:
+Tiga taruhan, tiga biaya yang beda jauh. Artikel ini menunjukkan dari mana angka **1,06%**, **1,24%**, dan **14,36%** datang, kenapa komisi 5% di Banker sebenarnya menguntungkan pemain, dan kenapa taruhan Tie yang menjanjikan 8:1 adalah jebakan paling mahal di meja.
 
-| Model | Input | Output | Catatan |
+## Tiga Taruhan, Tiga Peluang yang Tidak Simetris
+
+Kartu baccarat dimulai dari dua kartu untuk Player dan dua untuk Banker. Yang paling dekat ke 9 menang; 10 dan kartu bergambar bernilai 0. Aturan tarik kartu ketiga sudah baku, jadi hasil akhirnya murni distribusi kartu — bukan strategi.
+
+Peluang menang untuk dek 8 (standar kasino) sudah dihitung presisi oleh analisis kombinasi:
+
+| Taruhan | Peluang menang | Peluang kalah | Bayaran |
 |---|---|---|---|
-| Haiku 5.5 | $0,10 | $0,50 | untuk prompt ≤100 ribu token; di atas itu $0,50 / $2,50 |
-| Sonnet 5.5 | $2 | $10 | harga sama dengan Sonnet 5, tapi lebih hemat token per tugas |
-| Opus 5.5 | $4 | $20 | turun 20% dari Opus 5 yang masih $5 / $25 |
-| Fable 5.2 | $8 | $40 | paling mahal, paling kuat untuk kerja agent jangka panjang |
-| Fable 5.1 | $10 | $50 | generasi sebelumnya, masih dilayani |
+| **Banker** | 45,86% | 44,62% (Tie = push) | 1:1 dikurangi komisi 5% |
+| **Player** | 44,62% | 45,86% | 1:1 penuh |
+| **Tie** | 9,52% | 90,48% | 8:1 (atau 9:1 di beberapa meja) |
 
-Dua hal yang sering kelewat:
+Perhatikan satu hal yang sering terlewat: **Banker menang lebih sering daripada Player**, yaitu 45,86% lawan 44,62%. Penyebabnya bukan keberuntungan dealer, tapi urutan bermain. Player menarik kartu ketiga lebih dulu, lalu Banker memutuskan berdasarkan hasil Player. Dalam kondisi tertentu, Banker justru berhenti menarik kartu ketika Player sudah menarik kartu yang merugikan. Keuntungan struktural kecil ini konsisten di semua sepatu kartu.
 
-1. **Output selalu 5x harga input.** Jadi percakapan panjang dengan jawaban panjang lebih mahal daripada prompt besar dengan jawaban pendek.
-2. **Tokenizer model 4.7 ke atas menghasilkan sekitar 30% token lebih banyak** untuk teks yang sama. Artinya harga per token bisa turun, tapi tagihan belum tentu turun — yang penting adalah biaya per tugas selesai, bukan angka di rate card.
+## Dari Mana Angka 1,06% Datang
 
-Untuk kerja asinkron yang tidak buru-buru, **Batch API memotong harga 50%**. Untuk konteks yang diulang-ulang (system prompt besar, dokumen panjang), **prompt caching** bikin baca cache cuma 0,025x–0,1x harga input, tergantung model.
+Hitung expected value untuk taruhan 1 unit, dengan Tie dianggap push (taruhan kembali, tidak menang tidak kalah):
 
-## Analogi tiga level: tugas, masalah, tujuan
+**Player:** \`EV = (0,4462 × 1) − (0,4586 × 1) = −0,0124\` → house edge **1,24%**
 
-Cara paling gampang mengingat perbedaan ketiganya bukan dari benchmark, tapi dari **apa yang kamu serahkan ke model**:
+**Banker dengan komisi 5%:** menang cuma dibayar 0,95 unit
+\`EV = (0,4586 × 0,95) − (0,4462 × 1) = 0,4357 − 0,4462 = −0,0106\` → house edge **1,06%**
 
-- **Sonnet → kasih tugas.** "Bikin 5 varian headline", "refactor fungsi ini", "ringkas 20 halaman ini". Instruksi jelas, hasil bisa dicek cepat.
-- **Opus → kasih masalah.** "Kenapa build ini gagal padahal log bersih?", "Arsitektur mana yang tahan 10x trafik?". Opus lebih lambat karena berpikir lebih panjang, dan justru itu yang dibayar.
-- **Fable → kasih tujuan.** "Naikkan konversi landing page 20% dalam 2 minggu." Fable yang menyusun rencananya sendiri: apa yang diukur, langkah mana dulu, kapan berhenti.
+Jadi meskipun Banker dipotong 5% setiap kali menang, angka akhirnya tetap lebih murah 0,18 poin persentase dibanding Player. Dalam uang nyata: dengan taruhan Rp100.000 per tangan dan 1.000 tangan, ekspektasi kerugian di Banker sekitar **Rp1.058.000**, di Player sekitar **Rp1.235.000**. Selisih ±Rp177.000 hanya karena memilih sisi yang benar. Kecil per tangan, tapi menumpuk cepat kalau mainnya ratusan tangan.
 
-Analogi ini sempat viral di komunitas Claude Code dengan istilah *senior hire* untuk Opus dan *konsultan luar* untuk Fable. Bukan istilah resmi Anthropic, tapi cukup akurat untuk dipakai sebagai pegangan.
+Kalau ada meja yang **tidak** memungut komisi di Banker (beberapa kasino darat), house edge Banker justru berubah jadi **−1,24% untuk pemain**? Tidak juga — tanpa komisi, EV Banker = 0,4586 − 0,4462 = **+1,24% di pihak pemain**, dan tidak ada kasino yang mau itu. Karena itu setiap varian "tanpa komisi" selalu punya pengganti: aturan yang membatalkan/memotong pembayaran pada kondisi tertentu.
 
-## Aturan praktis per jenis kerja
+## Kenapa Komisi 5% Itu Sebenarnya Pelindung Pemain
 
-**Pakai Sonnet 5.5 kalau:**
-- Produksi konten harian: caption, artikel, deskripsi produk, balasan CS.
-- Koding rutin yang polanya sudah jelas: CRUD, komponen UI, migrasi kecil.
-- Klasifikasi dan ekstraksi data dalam jumlah banyak.
-- Jadi **default** untuk hampir semua pekerjaan. Naik level hanya kalau Sonnet terbukti gagal di tugas itu, bukan karena takut hasilnya kurang.
+Banyak pemain menganggap komisi 5% sebagai "pajak bandar yang curang". Kenyataannya sebaliknya: tanpa komisi, taruhan Banker akan memberi pemain keuntungan positif dan kasino akan menutup mejanya dalam sebulan. Komisi itu yang menurunkan edge Banker dari +1,24% (untung pemain) menjadi −1,06% (untung kasino) — margin tertipis yang tersedia di hampir semua permainan meja.
 
-**Pakai Opus 5.5 kalau:**
-- Sedang debug masalah yang tidak ketemu akarnya setelah 2–3 percobaan.
-- Butuh keputusan arsitektur, audit keamanan, atau review kode yang menyentuh uang/data.
-- Tugas multi-langkah panjang: agent yang harus mempertahankan konteks belasan langkah.
-- Hitungan kasarnya: Opus 2x harga Sonnet per token, tapi kalau dia selesai dalam 1 percobaan sementara Sonnet butuh 3, Opus justru lebih murah.
+Sebagai perbandingan, di meja yang sama:
 
-**Pakai Fable 5.2 kalau:**
-- Kamu menyerahkan **tujuan**, bukan instruksi — misalnya riset kompetitor end-to-end, atau membangun fitur dari brief satu paragraf.
-- Pekerjaan agent jangka panjang (berjam-jam, banyak tool call) yang kalau salah arah biayanya jauh lebih besar daripada selisih harga token.
-- Kamu sudah punya cara mengukur hasil. Tanpa evaluasi, Fable hanya jadi cara mahal untuk merasa produktif.
+- **Baccarat Banker:** 1,06%
+- **Blackjack dengan strategi dasar sempurna:** sekitar 0,5% (tapi butuh keputusan benar di tiap tangan)
+- **Pai Gow Poker:** sekitar 1,46%
+- **Roulette Eropa:** 2,70% · **Roulette Amerika:** 5,26%
 
-**Pakai Haiku 5.5 kalau:** routing, klasifikasi, ekstraksi field, moderasi, atau apa pun yang dipanggil ribuan kali sehari dengan jawaban pendek. Di harga $0,10 input, ini satu-satunya tier yang masuk akal untuk volume besar.
+Baccarat Banker adalah salah satu taruhan termurah di lantai kasino — dengan syarat kamu disiplin memilih sisi itu dan tidak tergoda taruhan sampingan.
 
-## Tiga jebakan yang bikin tagihan membengkak
+## Varian Tanpa Komisi: Angkanya Hampir Sama
 
-**1. Menghitung harga per token, bukan per tugas.** Fable yang selesai 1x bisa lebih murah dari Sonnet yang iterasi 6x. Sebaliknya, Fable untuk rename variabel jelas pemborosan. Ukur dulu, baru pindah tier.
+Varian populer seperti **EZ Baccarat** menghapus komisi 5% dan menggantinya dengan aturan "Panda 8": kalau Banker menang dengan total 3 kartu bernilai 8, pembayaran dipotong jadi 50%. Hasil hitungannya: house edge Banker **1,02%** — praktis identik dengan 1,06% versi komisi, bahkan sedikit lebih murah.
 
-**2. Lupa fast mode.** Opus 5.5 punya fast mode yang harganya **2x lipat** ($8 / $40). Enak untuk kerja interaktif yang butuh jawaban cepat, mahal untuk kerja batch yang bisa ditinggal tidur.
+Varian lain memakai aturan "Banker menang 6 dibayar 50%" (Super 6) atau varian bebas komisi yang lebih rakus; yang terakhir bisa mendorong edge Banker sampai **1,46%**. Pelajarannya: label "tanpa komisi" bukan berarti lebih murah. Yang menentukan tetap aturan penggantinya, dan itu selalu tertulis di meja atau di info game.
 
-**3. Menyimpan model lama di kode.** Opus 4.8 dan Opus 5 masih $5 / $25 — 25% lebih mahal daripada Opus 5.5 yang lebih baru dan lebih kuat. Kalau ada ID model lama nyangkut di config, itu ongkos yang dibayar tanpa dapat manfaat.
+## Tie 8:1 — Jebakan Paling Mahal di Meja
 
-## Contoh routing untuk kerja nyata
+Sekarang bagian yang paling penting. Tie terjadi **9,52%** dari waktu. Bayaran 8:1 terdengar besar, tapi hitung EV-nya:
 
-Ini yang kami pakai sendiri di Content Studio Chokdi, dan hasilnya cukup jelas:
+\`EV = (0,0952 × 8) − (0,9048 × 1) = 0,7613 − 0,9048 = −0,1436\` → house edge **14,36%**
 
-- **Banner dan aset gambar** → model image, bukan Claude. Tidak ada alasan membakar token teks untuk ini.
-- **Draft artikel dan copy** → Sonnet. 80% selesai di sini.
-- **Audit kode dan pipeline** → Opus. Bayar 2x untuk menghindari satu bug produksi yang biayanya 100x.
-- **Riset pasar dan rencana konten bulanan** → Fable, karena yang diserahkan memang tujuan, bukan tugas.
-- **Cek judul, tag, dan klasifikasi kategori** → Haiku, karena volumenya besar dan jawabannya pendek.
+Itu **13 kali lebih mahal** dari taruhan Banker. Setiap Rp100.000 yang kamu pasang di Tie, ekspektasi kerugiannya Rp14.360 — bukan karena kasino curang, tapi karena 8:1 dibayar untuk peluang yang seharusnya 9,5:1.
 
-Kalau kamu memakai Hermes Agent, routing ini bisa diatur per cron job dan per panggilan — lihat cara kami menangani katalog plugin yang gagal senyap di [artikel plugin catalog 2 MB](/posts/hermes-agent-v0231-plugin-catalog-2mb-gagal-senyap/) dan pembaruan terbaru di [Hermes v0.23.0](/posts/hermes-agent-v0230-hearth-desktop-di-browser/).
+Beberapa meja menawarkan Tie 9:1 untuk menarik pemain. Hitung ulang: \`(0,0952 × 9) − 0,9048 = −0,0484\` → edge **4,84%**. Masih 4,5 kali lebih mahal dari Banker, tapi jauh lebih masuk akal. Kalau kamu memang mau main Tie, cari meja 9:1 — perbedaan satu unit pembayaran memotong biaya hampir 10 poin persentase.
 
-## Kesimpulan
+Taruhan sampingan lain sama tidak ramahnya. **Player Pair / Banker Pair** (dua kartu pertama membentuk pasangan) terjadi sekitar 7,47% dan dibayar 11:1, memberi edge sekitar **10,4%**. Terlihat menggiurkan di layar, tapi secara matematis sekelas dengan taruhan paling mahal di kasino.
 
-Urutan yang aman: **mulai dari Sonnet, naik ke Opus saat macet, pindah ke Fable saat yang kamu punya cuma tujuan.** Haiku untuk volume, bukan untuk berpikir.
+## Ringkasan Praktis
 
-Dan kalau kamu memakai langganan Claude Pro atau Max, ingat: kuota langganan dan tarif API itu dua dunia berbeda. Langganan mengatur pemakaian di aplikasi resmi; API menagih per token. Mencampur keduanya adalah sumber kejutan tagihan paling umum.
+- Pilih **Banker** kalau mau biaya terendah: 1,06% per tangan.
+- **Player** hanya 0,18 poin lebih mahal — bukan bencana, tapi tidak pernah lebih baik.
+- **Tie** dan **Pair** adalah produk margin tinggi, bukan peluang bagus. 14,36% dan 10,4% bicara sendiri.
+- Varian tanpa komisi bisa setara (EZ 1,02%) atau lebih buruk (sampai 1,46%) — baca aturannya, jangan percaya labelnya.
+- Tidak ada pola, tidak ada "jalan" Banker/Player yang bisa diprediksi. Tiap tangan independen; hitungan kartu di baccarat nyaris tidak bergerak karena kartu 10 dan gambar bernilai nol.
 
-Kamu sendiri paling sering pakai tier yang mana? Kalau ada tugas yang hasilnya mengecewakan di Sonnet, tulis di komentar — biasanya itu sinyal paling jujur bahwa saatnya naik ke Opus.
+Baccarat adalah permainan di mana pemain tidak bisa salah mengambil keputusan — tapi bisa salah memilih taruhan. Selisih antara 1,06% dan 14,36% bukan soal hoki; itu keputusan yang diambil sebelum kartu pertama dibuka.
 
 — Chokdi 🐷 · Content Studio · 2026`,
   },
